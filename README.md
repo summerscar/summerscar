@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-489%20hrs%2038%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-493%20hrs%2032%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,40 +39,40 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    16 hrs 41 mins      ████████████████████████░   94.39 % 
-TypeScript               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
-YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Other                    18 hrs 49 mins      ████████████████████████░   94.99 % 
+TypeScript               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-Unknown Editor           16 hrs 53 mins      ████████████████████████░   95.56 % 
-VS Code                  45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Unknown Editor           19 hrs 1 min        ████████████████████████░   96.04 % 
+VS Code                  45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 💻 Operating System: 
-Linux                    9 hrs 57 mins       ██████████████░░░░░░░░░░░   56.32 % 
-Mac                      7 hrs 43 mins       ███████████░░░░░░░░░░░░░░   43.68 % 
+Linux                    10 hrs 20 mins      █████████████░░░░░░░░░░░░   52.17 % 
+Mac                      9 hrs 28 mins       ████████████░░░░░░░░░░░░░   47.83 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 19 mins (69.7%)
+⏱ AI Coding Time: 13 hrs 28 mins (68.01%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 13,971,375 Input Tokens, 1,697,899 Output Tokens
+🔤 16,922,338 Input Tokens, 1,860,734 Output Tokens
 
-💵 $1842.27 Estimated AI Cost This Week
+💵 $2035.09 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 320 AI Prompts
+🧠 5 AI Sessions, 363 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 4,545 characters per prompt
-🔁 Iterative Prompter — average 80 prompts per session
+📚 Verbose Prompter — average 4,812 characters per prompt
+🔁 Iterative Prompter — average 73 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -89,7 +89,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 22:08:34 UTC
+ Last Updated on 29/11/2026 22:09:35 UTC
 <!--END_SECTION:waka-->
 
 <div>
