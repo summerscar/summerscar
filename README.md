@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-496%20hrs%2018%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-497%20hrs%2057%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,37 +39,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    12 hrs 49 mins      █████████████████████████   99.47 % 
-TypeScript               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Other                    7 hrs 27 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           12 hrs 49 mins      █████████████████████████   99.47 % 
-VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Unknown Editor           7 hrs 27 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      6 hrs 46 mins       █████████████░░░░░░░░░░░░   52.57 % 
-Linux                    6 hrs 6 mins        ████████████░░░░░░░░░░░░░   47.43 % 
+Linux                    3 hrs 51 mins       █████████████░░░░░░░░░░░░   51.83 % 
+Mac                      3 hrs 35 mins       ████████████░░░░░░░░░░░░░   48.17 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 19 mins (64.57%)
+⏱ AI Coding Time: 4 hrs 27 mins (59.84%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 20,423,141 Input Tokens, 1,481,647 Output Tokens
+🔤 16,593,532 Input Tokens, 937,306 Output Tokens
 
-💵 $1239.07 Estimated AI Cost This Week
+💵 $871.23 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 259 AI Prompts
+🧠 7 AI Sessions, 160 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 5,407 characters per prompt
-🔁 Iterative Prompter — average 37 prompts per session
+📚 Verbose Prompter — average 5,049 characters per prompt
+🔁 Iterative Prompter — average 23 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -86,7 +84,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 22:31:11 UTC
+ Last Updated on 05/12/2026 22:19:14 UTC
 <!--END_SECTION:waka-->
 
 <div>
