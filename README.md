@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-501%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-502%20hrs%2042%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,42 +39,42 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    7 hrs 14 mins       █████████████████████████   100.00 % 
+Other                    4 hrs 11 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           7 hrs 14 mins       █████████████████████████   100.00 % 
+Unknown Editor           4 hrs 11 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    7 hrs 14 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 11 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 38 mins (64.21%)
+⏱ AI Coding Time: 2 hrs 23 mins (56.89%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 5,863,368 Input Tokens, 904,556 Output Tokens
+🔤 3,914,336 Input Tokens, 561,104 Output Tokens
 
-💵 $540.07 Estimated AI Cost This Week
+💵 $327.00 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 93 AI Prompts
+🧠 7 AI Sessions, 41 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
+📝 Concise Prompter — average 149 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               55 repos            ██████████████░░░░░░░░░░░   55.00 % 
-TypeScript               19 repos            █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
+JavaScript               54 repos            ██████████████░░░░░░░░░░░   54.00 % 
+TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
 HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
 Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
 Java                     2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
@@ -83,7 +83,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 05:40:57 UTC
+ Last Updated on 15/12/2026 12:00:54 UTC
 <!--END_SECTION:waka-->
 
 <div>
