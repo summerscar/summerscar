@@ -39,52 +39,52 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    6 hrs 3 mins        █████████████████████████   100.00 % 
+Other                    9 hrs 27 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           6 hrs 3 mins        █████████████████████████   100.00 % 
+Unknown Editor           9 hrs 27 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    5 hrs 42 mins       ████████████████████████░   94.39 % 
-Mac                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+Linux                    9 hrs 6 mins        ████████████████████████░   96.41 % 
+Mac                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 25 mins (56.51%)
+⏱ AI Coding Time: 5 hrs 36 mins (59.39%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 6,349,664 Input Tokens, 1,146,861 Output Tokens
+🔤 16,930,994 Input Tokens, 2,018,379 Output Tokens
 
-💵 $500.20 Estimated AI Cost This Week
+💵 $1256.57 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 66 AI Prompts
+🧠 6 AI Sessions, 120 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 247 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📝 Concise Prompter — average 149 characters per prompt
+🔁 Iterative Prompter — average 20 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               54 repos            ██████████████░░░░░░░░░░░   54.00 % 
+JavaScript               53 repos            █████████████░░░░░░░░░░░░   53.00 % 
 TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
 HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
 Java                     2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 ```
 
 
 
 
- Last Updated on 17/12/2026 19:45:32 UTC
+ Last Updated on 18/12/2026 19:46:34 UTC
 <!--END_SECTION:waka-->
 
 <div>
