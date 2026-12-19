@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-504%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-507%20hrs%2017%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,35 +39,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    9 hrs 27 mins       █████████████████████████   100.00 % 
+Other                    11 hrs 37 mins      █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           9 hrs 27 mins       █████████████████████████   100.00 % 
+Unknown Editor           11 hrs 37 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    9 hrs 6 mins        ████████████████████████░   96.41 % 
-Mac                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Linux                    11 hrs 16 mins      ████████████████████████░   97.08 % 
+Mac                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 36 mins (59.39%)
+⏱ AI Coding Time: 6 hrs 39 mins (57.25%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 16,930,994 Input Tokens, 2,018,379 Output Tokens
+🔤 20,199,460 Input Tokens, 2,309,678 Output Tokens
 
-💵 $1256.57 Estimated AI Cost This Week
+💵 $1518.47 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 120 AI Prompts
+🧠 6 AI Sessions, 146 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 149 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
+📝 Concise Prompter — average 125 characters per prompt
+🔁 Iterative Prompter — average 24 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -84,7 +84,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 19:46:34 UTC
+ Last Updated on 19/12/2026 19:07:41 UTC
 <!--END_SECTION:waka-->
 
 <div>
