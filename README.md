@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-509%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-509%20hrs%2022%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,35 +39,34 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    11 hrs 25 mins      █████████████████████████   100.00 % 
+Other                    9 hrs 9 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           11 hrs 25 mins      █████████████████████████   100.00 % 
+Unknown Editor           9 hrs 9 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    11 hrs 5 mins       ████████████████████████░   97.03 % 
-Mac                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+Linux                    9 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 40 mins (58.35%)
+⏱ AI Coding Time: 5 hrs 4 mins (55.43%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 19,338,442 Input Tokens, 2,198,167 Output Tokens
+🔤 16,707,870 Input Tokens, 1,591,919 Output Tokens
 
-💵 $1476.57 Estimated AI Cost This Week
+💵 $1279.28 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 155 AI Prompts
+🧠 6 AI Sessions, 106 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 86 characters per prompt
-🔁 Iterative Prompter — average 26 prompts per session
+📝 Concise Prompter — average 23 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -84,7 +83,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 22:38:50 UTC
+ Last Updated on 22/12/2026 20:52:04 UTC
 <!--END_SECTION:waka-->
 
 <div>
