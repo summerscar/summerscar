@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-509%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-509%20hrs%2041%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,25 +39,25 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    9 hrs 9 mins        █████████████████████████   100.00 % 
+Other                    8 hrs 45 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           9 hrs 9 mins        █████████████████████████   100.00 % 
+Unknown Editor           8 hrs 45 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    9 hrs 9 mins        █████████████████████████   100.00 % 
+Linux                    8 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 4 mins (55.43%)
+⏱ AI Coding Time: 4 hrs 51 mins (55.47%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 16,707,870 Input Tokens, 1,591,919 Output Tokens
+🔤 16,594,967 Input Tokens, 1,502,964 Output Tokens
 
-💵 $1279.28 Estimated AI Cost This Week
+💵 $1236.41 Estimated AI Cost This Week
 
 🧠 6 AI Sessions, 106 AI Prompts
 
@@ -83,7 +83,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 20:52:04 UTC
+ Last Updated on 23/12/2026 20:43:49 UTC
 <!--END_SECTION:waka-->
 
 <div>
