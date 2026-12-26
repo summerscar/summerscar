@@ -31,7 +31,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-509%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-510%20hrs%207%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -39,34 +39,34 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 45 mins       █████████████████████████   100.00 % 
+Other                    3 hrs 33 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           5 hrs 45 mins       █████████████████████████   100.00 % 
+Unknown Editor           3 hrs 33 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    5 hrs 45 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 49 mins (49.15%)
+⏱ AI Coding Time: 1 hr 41 mins (47.69%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 6,672,312 Input Tokens, 684,106 Output Tokens
+🔤 3,460,721 Input Tokens, 394,728 Output Tokens
 
-💵 $505.40 Estimated AI Cost This Week
+💵 $248.12 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 55 AI Prompts
+🧠 10 AI Sessions, 26 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 17 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 16 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -83,7 +83,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 20:35:01 UTC
+ Last Updated on 26/12/2026 19:25:55 UTC
 <!--END_SECTION:waka-->
 
 <div>
