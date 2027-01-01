@@ -39,33 +39,33 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 58 mins       █████████████████████████   100.00 % 
+Other                    3 hrs 22 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           3 hrs 58 mins       █████████████████████████   100.00 % 
+Unknown Editor           3 hrs 22 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    3 hrs 58 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 46 mins (19.5%)
+⏱ AI Coding Time: 30 mins (14.94%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 5,778,013 Input Tokens, 492,198 Output Tokens
+🔤 5,357,112 Input Tokens, 405,388 Output Tokens
 
-💵 $292.47 Estimated AI Cost This Week
+💵 $267.02 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 31 AI Prompts
+🧠 41 AI Sessions, 25 AI Prompts
 
 Dsh-Wakatime-Plugin      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 56 characters per prompt
+📝 Concise Prompter — average 64 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -83,7 +83,7 @@ Java                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 21:25:05 UTC
+ Last Updated on 01/01/2027 21:42:19 UTC
 <!--END_SECTION:waka-->
 
 <div>
